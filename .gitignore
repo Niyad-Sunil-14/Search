@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Database files
+*.sqlite3
+db.sqlite3
+users.db.sqlite3
+aqua.db.sqlite3
+blue.db.sqlite3
+
+# Django specific
+local_settings.py
+db.sqlite3-journal
+
+# Static and Media files
+static/
+media/
+
+# Environment variables
+.env
+
+# IDE specific files
+.vscode/
+.idea/
